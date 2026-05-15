@@ -1,1 +1,3 @@
 # devops_opration
+
+this is a my first devops prectical ....
